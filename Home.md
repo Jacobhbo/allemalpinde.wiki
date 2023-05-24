@@ -5,3 +5,5 @@
 #### • [Gr Programmering MÅLPINDE](https://github.com/Jacobhbo/Grprogrammeringmalpinde/wiki/Gr-Programmering)
 
 #### • [Netværk MÅLPINDE](https://github.com/Jacobhbo/Netverk/wiki)
+
+#### • [Studieteknik](https://github.com/Jacobhbo/Studieteknik/wiki)

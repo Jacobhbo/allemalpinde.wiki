@@ -1,4 +1,4 @@
-# Welcome to the allemalpinde wiki!
+# Velkommen til allemalpinde wiki!
 
 #### • [SQL MÅLPINDE](https://github.com/Jacobhbo/Fremoke/wiki/SQL-m%C3%A5lpinde)
 
